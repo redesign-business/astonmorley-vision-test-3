@@ -1,0 +1,396 @@
+{
+  "images": [
+    {
+      "path": "public/images/am-realestate-d8f3a082df.png",
+      "dimensions": "927x489",
+      "description": "Logo with the text ASTON MORLEY inside a bordered rectangle and smaller text REAL ESTATE SERVICES beneath.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO — ASTON MORLEY"
+    },
+    {
+      "path": "public/images/banner-7e8b4425b2.jpg",
+      "dimensions": "1920x1280",
+      "description": "Scenic lake with clear turquoise water, rocks, and pine trees under a blue sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO — banner.jpg"
+    },
+    {
+      "path": "public/images/shutterstock_226680091-59cd67f63b.jpg",
+      "dimensions": "1000x667",
+      "description": "Autumn landscape with a wooden cabin, trees, and a dirt path under a bright blue sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO"
+    },
+    {
+      "path": "public/images/image-asset-bedd1eea62.jpeg",
+      "dimensions": "1000x667",
+      "description": "Handshake over a desk with a small house model and office items, suggesting a business meeting.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO"
+    },
+    {
+      "path": "public/images/shutterstock_779216197-fe6b189daa.jpg",
+      "dimensions": "1000x667",
+      "description": "Close-up of two people in business attire exchanging documents at a desk with papers and a tablet.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO — shutterstock_779216197.jpg"
+    },
+    {
+      "path": "public/images/shutterstock_548136238-f091925556.jpg",
+      "dimensions": "1000x667",
+      "description": "Row of lakeside buildings along a body of water with trees in the background.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — WELCOME TO — shutterstock_548136238.jpg"
+    },
+    {
+      "path": "public/images/stati-d8808f2ad5.jpg",
+      "dimensions": "640x640",
+      "description": "Satellite map view showing a lake and surrounding area centered near South Lake Tahoe.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — Map View — 3079 Harrison Avenue Suite 11, South Lake Tahoe, CA, 96150"
+    },
+    {
+      "path": "public/images/footer-logo-25a9fc116b.jpg",
+      "dimensions": "300x142",
+      "description": "Aston Morley logo in a white rectangular border on black background.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — MAP"
+    },
+    {
+      "path": "public/images/blue-seal-293-61-bbb-90059044-a5106ac74e.png",
+      "dimensions": "293x61",
+      "description": "BBB Accredited Business badge with blue banner and logo.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — MAP — Aston Morley BBB Business Review"
+    },
+    {
+      "path": "public/images/logo-14c7f0ded1.jpg",
+      "dimensions": "200x200",
+      "description": "Aston Morley logo in a white border on black background.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/david-email-sig-5c80f7e7ab.jpg",
+      "dimensions": "1093x320",
+      "description": "Real estate agent branded banner with photo and multiple logos.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — HOMES FOR SALE IN — David-email-sig.jpg"
+    },
+    {
+      "path": "public/images/laketahoe-54eff34fb9.jpg",
+      "dimensions": "1000x750",
+      "description": "Clear lake with rocks, trees, and blue sky at a scenic outdoor spot.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_1126949582-d2698ec1a0.jpg",
+      "dimensions": "1000x750",
+      "description": "Sunset over hills with houses and trees in the foreground.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_1109899502-8387c137f3.jpg",
+      "dimensions": "1000x750",
+      "description": "Aerial coastal landscape with blue water and tree-covered shore.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_517164559-4758e5b5f2.jpg",
+      "dimensions": "1000x666",
+      "description": "Historic brick storefront with sidewalk seating and signage.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/sta.-clarita-18a3f4f4ff.jpg",
+      "dimensions": "1000x664",
+      "description": "A two-story suburban house with a brown-beige exterior and a two-car garage.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_1675855966-690563f962.jpg",
+      "dimensions": "750x1000",
+      "description": "A wooden pedestrian bridge over a small stream in a natural park setting.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_231688858-e1772c937a.jpg",
+      "dimensions": "1000x502",
+      "description": "A sunset over grassy hills with trees silhouetted against a colorful sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/image-asset-22c6fd819a.jpeg",
+      "dimensions": "600x600",
+      "description": "A portrait of a bearded man in a blazer smiling outdoors.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — Bought a Single Family home in 2026 in Soda springs, CA. — David Howie"
+    },
+    {
+      "path": "public/images/600-by-600-c02b61b48c.jpg",
+      "dimensions": "600x600",
+      "description": "Another copy of index 19 showing the same bearded man portrait outdoors.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — Realtors — David J. Howie, MSFA"
+    },
+    {
+      "path": "public/images/img_5273-1--10f38309c1.jpg",
+      "dimensions": "175x186",
+      "description": "A smiling woman wearing a hat outdoors.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — Realtors — Pam Gilger ®"
+    },
+    {
+      "path": "public/images/brandimitchell_83230158_brandi-40f9727721.jpg",
+      "dimensions": "2048x2048",
+      "description": "A woman with glasses taking a selfie indoors on a brown leather chair.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — Realtors — Brandi Mitchell ®"
+    },
+    {
+      "path": "public/images/00b0b_2hgfxffaeafz_0jm0cz_1200x900-620f049e18.jpg",
+      "dimensions": "1200x805",
+      "description": "A cozy bedroom with two double beds, yellow walls, and a ceiling fan.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 00b0b_2HGfxfFaeaFz_0jm0cZ_1200x900.jpg"
+    },
+    {
+      "path": "public/images/00s0s_czqjtlpuxdsz_0jm0cy_1200x900-61ecb96c73.jpg",
+      "dimensions": "1200x804",
+      "description": "A wooden deck with outdoor chairs and a view of trees.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 00S0S_cZQJTlPUxDSz_0jm0cY_1200x900.jpg"
+    },
+    {
+      "path": "public/images/00y0y_k12h5spsnlxz_0fu0an_1200x900-1e01b99738.jpg",
+      "dimensions": "960x643",
+      "description": "A living room with a stone fireplace, beige sofas, and windows.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 00y0y_k12H5sPSnlxz_0fu0an_1200x900.jpg"
+    },
+    {
+      "path": "public/images/00101_in3xa6nwa5tz_0jm0cz_1200x900-e99028cf88.jpg",
+      "dimensions": "1200x805",
+      "description": "A living room with beige seating around a central table and a stone fireplace.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 00101_iN3xA6Nwa5Tz_0jm0cZ_1200x900.jpg"
+    },
+    {
+      "path": "public/images/card-room-2-f271d8adcd.jpg",
+      "dimensions": "1500x1000",
+      "description": "A hot tub on a deck with wine glasses and forest backdrop.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — Card Room 2.jpg"
+    },
+    {
+      "path": "public/images/kitchen-combo-4609db1d20.jpg",
+      "dimensions": "1500x1000",
+      "description": "A dining room with a poker table style setup and rustic wood accents.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — Kitchen Combo.jpg"
+    },
+    {
+      "path": "public/images/living-9f591014f9.jpg",
+      "dimensions": "1500x1000",
+      "description": "A spacious living room with a large sectional sofa, wood paneled ceiling, and glass doors opening to an outdoor area.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — Living.jpg"
+    },
+    {
+      "path": "public/images/yakima-07c8c1a80b.jpg",
+      "dimensions": "1500x1000",
+      "description": "A rustic multi-story wooden house with stone accents and a two-car garage, set among trees at dusk.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — Yakima.jpg"
+    },
+    {
+      "path": "public/images/4225-piney-wood-rd-carnelian-bay-ca-96140-high-res-1-ea47e479a0.jpg",
+      "dimensions": "2500x1667",
+      "description": "A modern cabin-style house with a sloped roof, large windows, and snow around the property at twilight.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 4225 Piney Wood Rd Carnelian Bay CA 96140 High Res-1.jpg"
+    },
+    {
+      "path": "public/images/4225-piney-wood-rd-carnelian-bay-ca-96140-high-res-6-397f90e712.jpg",
+      "dimensions": "2500x1667",
+      "description": "A dining area with a long wooden table, leather seating, and a high ceiling with exposed beams in a loft-like space.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 4225 Piney Wood Rd Carnelian Bay CA 96140 High Res-6.jpg"
+    },
+    {
+      "path": "public/images/4225-piney-wood-rd-carnelian-bay-ca-96140-high-res-11-2a7cdd5d5d.jpg",
+      "dimensions": "2500x1667",
+      "description": "A game room featuring a pool table, wall decor with bears, and a cozy seating arrangement.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 4225 Piney Wood Rd Carnelian Bay CA 96140 High Res-11.jpg"
+    },
+    {
+      "path": "public/images/09_2560-lake-forest-eb3abe6a79.jpg",
+      "dimensions": "2500x1667",
+      "description": "A kitchen and dining area with a granite countertop, wooden cabinetry, and a dining table.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 09_2560 Lake forest.jpg"
+    },
+    {
+      "path": "public/images/4225-piney-wood-rd-carnelian-bay-ca-96140-high-res-17-ec783704d2.jpg",
+      "dimensions": "2500x1667",
+      "description": "A loft-style living area with a staircase, TV, and seating arranged around a central space.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 4225 Piney Wood Rd Carnelian Bay CA 96140 High Res-17.jpg"
+    },
+    {
+      "path": "public/images/13_2560-lake-forest-4ce8ead760.jpg",
+      "dimensions": "2500x1667",
+      "description": "A kitchen with a granite countertop, wooden cabinets, and modern stainless steel appliances.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 13_2560 Lake forest.jpg"
+    },
+    {
+      "path": "public/images/33_2560-lake-forest-d284abfd96.jpg",
+      "dimensions": "2500x1667",
+      "description": "A row of modern townhouses by a pebbled beach with trees and a clear sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — A Vacation or Home Rental lasting less than 28 to 30 consecutive days (the exact duration may vary by county). Rentals exceeding this timeframe are typically categorized as ski leases or long-term rentals. — 33_2560 Lake forest.jpg"
+    },
+    {
+      "path": "public/images/shutterstock_20684824-1d5d734d0d.jpg",
+      "dimensions": "1000x695",
+      "description": "A concrete arch bridge spans a river through a rocky, forested gorge.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shutterstock_1071074870-4f77fa83bd.jpg",
+      "dimensions": "1000x667",
+      "description": "A large white domed government or courthouse building with columns set against a blue sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/image-asset-2f6141ae2e.jpeg",
+      "dimensions": "1920x1080",
+      "description": "A bright blue lake with rocks and pine trees along the shore, and mountains in the distance.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES — David J. Howie, MSFA"
+    },
+    {
+      "path": "public/images/shutterstock_1419116654-208b26de40.jpg",
+      "dimensions": "1000x750",
+      "description": "A turquoise-green storefront building with a sign and a sidewalk in front.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/loomis-4360d51571.jpg",
+      "dimensions": "1500x1028",
+      "description": "A sprawling single-story ranch-style house behind a white fence with a manicured lawn.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/placerville-afa4eb81a0.jpg",
+      "dimensions": "1500x1358",
+      "description": "A two-story Victorian-style house with a turret, front porch, and flowering landscaping.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/shingle-72e11eebe6.jpg",
+      "dimensions": "1500x1000",
+      "description": "A charming two-story house with a wraparound porch and well-kept garden in front.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/southlaketahoe-15255a3fa6.jpg",
+      "dimensions": "1500x1148",
+      "description": "A wooden cabin with a deck in a forested, snowy landscape.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/tahoecity-5b1b7e23a5.jpg",
+      "dimensions": "1500x844",
+      "description": "A snowy wooden cabin in a forest clearing with smoke from chimney.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/altahoe-dd51d01fd4.jpg",
+      "dimensions": "1500x1432",
+      "description": "A snow-covered cabin with warm lights under a dramatic aurora-like sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/blueoaks-1d5233b0b9.jpg",
+      "dimensions": "1500x1000",
+      "description": "A modern suburban house with a light beige exterior and a well-kept lawn.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/diamondoaks-2c943ff41e.jpg",
+      "dimensions": "1500x934",
+      "description": "A large upscale house with stone accents and a dramatic evening sky.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/downtown-lincoln-c4d03b1554.jpg",
+      "dimensions": "1000x665",
+      "description": "A Mediterranean-style house with a stucco exterior and curved entryway.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/east-roseville-parkway-be72535ffe.jpg",
+      "dimensions": "1000x665",
+      "description": "A two-story house with a manicured front yard and green lawn.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/el-dorado-hills-cd991a97a1.jpg",
+      "dimensions": "1000x665",
+      "description": "A contemporary house with mixed materials and a wooden fence.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/foothiljunction-b1001412a8.jpg",
+      "dimensions": "1500x1000",
+      "description": "A colorful Spanish-style bungalow with a vibrant garden.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/highland-reserve-3143d88211.jpg",
+      "dimensions": "1000x665",
+      "description": "A two-story blue-and-white seaside house with a brick staircase and manicured lawn.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/johnson-ranch-5b7471b286.jpg",
+      "dimensions": "1000x665",
+      "description": "A cream-colored house with red-tiled roof and arched driveway, surrounded by greenery.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    },
+    {
+      "path": "public/images/junctionwest-af33591cae.jpg",
+      "dimensions": "1500x1000",
+      "description": "A young girl on a bed with a small gray kitten indoors, holding a flower.",
+      "source": "business-website",
+      "context": "ASTON MORLEY REAL ESTATE SERVICES"
+    }
+  ]
+}
